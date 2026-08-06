@@ -38,10 +38,10 @@ The website includes:
 
 ## 🌐 Live Demo
 
-After deploying on Vercel, add your live website link here:
+After deploying on Vercel, 
 
 ```
-https://your-project-name.vercel.app
+https://vscode-dark-and-light-feature-using.vercel.app/
 ```
 
 ## 🤝 Contributing
